@@ -1,6 +1,7 @@
 <h2>  Hi there 👋 </h2>
 <!-- <img src="https://github.com/ThaisGabriele/ThaisGabriele/blob/main/images/cover.png" > -->
 # 💫 About Me:
+
 - 🎓 Computer Science graduate from the Federal University of Amazonas (UFAM)<br>- 💼 Currently working as an Operations Analyst, turning operational data into reliable reports and KPIs<br>- 🤝 Looking to collaborate on **data engineering** projects involving **sports** or **education** data<br>- 🌱 Currently learning **Databricks** and **Apache Spark**<br>- 💬 Ask me about data analysis, statistics, data engineering and volleyball 🏐<br>- ⚡ Fun fact: I'm studying languages with the goal of becoming a polyglot someday 🌍<br>
 
 
